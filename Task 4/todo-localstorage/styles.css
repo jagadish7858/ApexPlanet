@@ -1,0 +1,18 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', sans-serif; background: #f1f5f9; color: #1e293b; padding: 40px 16px; }
+.app { max-width: 540px; margin: 0 auto; background: #fff; padding: 28px; border-radius: 14px; box-shadow: 0 6px 20px rgba(0,0,0,0.06); }
+h1 { color: #0f4c5c; margin-bottom: 18px; font-size: 1.5rem; }
+h1 small { font-size: 0.85rem; color: #64748b; font-weight: 500; }
+.input-row { display: flex; gap: 10px; margin-bottom: 16px; }
+.input-row input { flex: 1; padding: 10px 12px; border: 1.5px solid #cbd5e1; border-radius: 8px; }
+.input-row button { background: #1b7f79; color: #fff; border: none; padding: 10px 18px; border-radius: 8px; font-weight: 600; cursor: pointer; }
+.filters { display: flex; gap: 8px; margin-bottom: 16px; }
+.filter-btn { background: #e2e8f0; border: none; padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; }
+.filter-btn.active { background: #0f4c5c; color: #fff; }
+.task-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.task-item { display: flex; justify-content: space-between; align-items: center; padding: 10px 12px; background: #f8fafc; border-radius: 8px; }
+.task-item.done span { text-decoration: line-through; color: #94a3b8; }
+.task-item span { cursor: pointer; flex: 1; }
+.del { background: #ef4444; color: #fff; border: none; padding: 5px 10px; border-radius: 6px; cursor: pointer; font-size: 0.8rem; }
+.back-link { margin-top: 20px; text-align: center; font-size: 0.9rem; }
+.back-link a { color: #0f4c5c; text-decoration: none; }
