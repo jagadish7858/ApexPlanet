@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ApexStore - Optimized Capstone E-Commerce Web Application" />
+  <title>Task 5 - ApexStore Capstone E-Commerce</title>
+  <link rel="stylesheet" href="styles.min.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="brand">ApexStore</div>
+    <button id="openCartBtn" class="cart-trigger">Cart (<span id="cartCount">0</span>)</button>
+  </nav>
+
+  <header class="hero">
+    <h1>ApexStore — Tech &amp; Accessories</h1>
+    <p>Optimized, responsive capstone e-commerce app with minified assets, lazy loading, and persistent cart.</p>
+  </header>
+
+  <main class="container">
+    <section class="toolbar">
+      <input type="search" id="searchInput" placeholder="Search products..." aria-label="Search products" />
+      <select id="categorySelect" aria-label="Filter by category">
+        <option value="all">All Categories</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Audio">Audio</option>
+        <option value="Accessories">Accessories</option>
+      </select>
+    </section>
+
+    <section id="catalog" class="catalog"></section>
+  </main>
+
+  <!-- Cart Drawer -->
+  <div id="cartDrawer" class="drawer-backdrop" role="dialog" aria-label="Shopping Cart">
+    <div class="drawer">
+      <div class="drawer-head">
+        <h2>Your Cart</h2>
+        <button id="closeCartBtn" class="close-btn" aria-label="Close cart">&times;</button>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="drawer-foot">
+        <div class="total-row">
+          <span>Total</span>
+          <span id="cartTotal">₹0</span>
+        </div>
+        <button id="checkoutBtn" class="checkout-btn">Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2026 ApexPlanet Web Development Internship — Task 5 Capstone</p>
+  </footer>
+
+  <script src="app.min.js" defer></script>
+</body>
+</html>
