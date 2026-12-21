@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task 3 - Advanced Styling & JavaScript</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>Advanced CSS & JavaScript</h1>
+    <p>Responsive media queries, an interactive quiz, and live public API integration.</p>
+  </header>
+
+  <main class="container">
+    <!-- Interactive Quiz Section -->
+    <section class="card" id="quizSection">
+      <div class="card-header">
+        <h2>Interactive Web Dev Quiz</h2>
+        <span id="quizProgress" class="pill">Question 1 of 5</span>
+      </div>
+      <div id="quizBody">
+        <p id="questionText" class="question"></p>
+        <div id="optionsContainer" class="options-grid"></div>
+        <div class="quiz-footer">
+          <p id="feedbackText" class="feedback"></p>
+          <button id="nextBtn" class="btn" hidden>Next Question</button>
+        </div>
+      </div>
+      <div id="quizResult" class="result-box" hidden>
+        <h3>Quiz Complete!</h3>
+        <p id="scoreText"></p>
+        <button id="restartBtn" class="btn">Try Again</button>
+      </div>
+    </section>
+
+    <!-- Live API Data Section -->
+    <section class="card" id="apiSection">
+      <div class="card-header">
+        <h2>Live Developer Joke (Public API)</h2>
+        <span class="pill">Fetch API</span>
+      </div>
+      <p class="api-note">Fetches real-time data from the Official Joke API with automatic offline fallback.</p>
+      <div id="jokeBox" class="joke-box">
+        <p id="jokeSetup" class="joke-setup">Click the button below to fetch a joke!</p>
+        <p id="jokePunchline" class="joke-punchline"></p>
+      </div>
+      <button id="fetchJokeBtn" class="btn">Fetch New Joke</button>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 ApexPlanet Web Development Internship — Task 3</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
